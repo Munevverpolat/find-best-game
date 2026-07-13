@@ -1,0 +1,3 @@
+cryptography
+pytest
+scapy==2.7.0
